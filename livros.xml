@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <livro>
+        <titulo>O Senhor dos Aneis</titulo>
+        <autor>J.R.R. Tolkien</autor>
+        <preco>89.90</preco>
+    </livro>
+    <livro>
+        <titulo>O Hobbit</titulo>
+        <autor>J.R.R. Tolkien</autor>
+        <preco>45.50</preco>
+    </livro>
+    <livro>
+        <titulo>1984</titulo>
+        <autor>George Orwell</autor>
+        <preco>38.00</preco>
+    </livro>
+    <livro>
+        <titulo>A Revolucao dos Bichos</titulo>
+        <autor>George Orwell</autor>
+        <preco>32.90</preco>
+    </livro>
+    <livro>
+        <titulo>Dom Casmurro</titulo>
+        <autor>Machado de Assis</autor>
+        <preco>29.90</preco>
+    </livro>
+</catalogo>
